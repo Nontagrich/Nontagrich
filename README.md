@@ -1,5 +1,5 @@
 <!-- ====== HEADER ====== -->
-<h1 align="center">Привет! สวัสดีครับ 👋 ผมชื่อ <ใส่ชื่อของคุณ></h1>
+<h1 align="center">=Nontagrich Panpanich</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">

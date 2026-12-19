@@ -9,7 +9,7 @@
 
 <!-- ====== GIF คุณอาเรีย ====== -->
 <p align="center">
-  <img src="ใส่ลิงก์GIFคุณอาเรียตรงนี้.gif" alt="Alya-san GIF" width="420" />
+  <img src="https://media.tenor.com/HGVnQynHnmQAAAAM/alya-kujou.gif)" alt="Alya-san GIF" width="420" />
 </p>
 
 <p align="center"><i>"Я тебя ..." — ไม่บอกหรอก ไปเดาเอาเอง 😳</i></p>

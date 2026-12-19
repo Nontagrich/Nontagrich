@@ -16,7 +16,7 @@
 
 ---
 <p align="center">
-  <img src="https://i.makeagif.com/media/1-12-2026/4zAt0R.gif" alt="coding gif" width="400" />
+  <img src="https://media1.tenor.com/m/9c_JmWSU3l0AAAAd/bakugo-deku.gif" alt="coding gif" width="400" />
 </p>
 
 

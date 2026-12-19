@@ -16,13 +16,9 @@
 
 ---
 <p align="center">
-  <img src="https://media1.tenor.com/m/9c_JmWSU3l0AAAAd/bakugo-deku.gif" alt="coding gif" width="400" />
-</p>
-<p align="center">
-  <img src="https://media1.tenor.com/m/c4Opj6uICVEAAAAd/bakugou-vs-all-for-one-bakugou.gif" alt="coding gif" width="400" />
-</p>
-<p align="center">
-  <img src="https://media1.tenor.com/m/r3mOLMP9UJwAAAAd/deku-final-season.gif" alt="coding gif" width="400" />
+  <img src="https://media1.tenor.com/m/9c_JmWSU3l0AAAAd/bakugo-deku.gif" alt="bakugo deku" width="260" />
+  <img src="https://media1.tenor.com/m/c4Opj6uICVEAAAAd/bakugou-vs-all-for-one-bakugou.gif" alt="bakugou vs all for one" width="260" />
+  <img src="https://media1.tenor.com/m/r3mOLMP9UJwAAAAd/deku-final-season.gif" alt="deku final season" width="260" />
 </p>
 
 
